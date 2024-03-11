@@ -70,7 +70,7 @@ Overall, the project aims to offer a user-friendly platform for users to create,
 
 I've contributed to UtsavSparsh in the following ways:
 
-### Added Login and Signup page
+### Added Feature Login and Signup pages
 
 - Developed a login and signup page using React Hook Form.
 - Both pages are fully responsive, ensuring optimal viewing on mobile and desktop devices.
