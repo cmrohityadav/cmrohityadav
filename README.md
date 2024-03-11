@@ -1,8 +1,3 @@
-- 👋 Hi, I’m Rohit Yadav
-- 👀 I’m interested in Web and App Development
-- 🌱 I’m currently learning C++ DSA
-
-  
 # Open Source Contributions
 Here are some projects I've contributed to:
 ## [UtsavSparsh](https://github.com/chinmaykeni9422/UtsavSparsh)
