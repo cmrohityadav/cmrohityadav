@@ -1,12 +1,14 @@
 # 👋 Hello, I'm Rohit Chhabiraj Yadav !
+
 I'm a software developer with expertise in Web and Mobile App development. I'm passionate about creating innovative solutions and exploring new technologies. Here, you'll find a collection of my projects and contributions spanning various domains and platforms.
 
-## 🔧 Technologies & Tools
+<details>
+  <summary><h2>🔧 Technologies & Tools</h2></summary>
 
 - **Languages:** C++, JavaScript
 - **Frontend Development:**
   - React.js
-  - Tailwind CCS
+  - Tailwind CSS
   - HTML/CSS/JavaScript
 - **Backend Development:**
   - Node.js
@@ -24,17 +26,24 @@ I'm a software developer with expertise in Web and Mobile App development. I'm p
   - UI/UX design principles
   - VS Code
   - Postman
+</details>
+
 ## 📚 Featured Projects
-### [Blog Web App](https://github.com/cmrohityadav/blog)
-- Developed a React.js web app called BLOG, integrating Appwrite for user authentication and ReactRedux Toolkit for state management. 
-- Utilized React Hook Form, React Router, and TinyMCE for user-friendly data entry and navigation, enabling users to create, edit, and delete posts with personalized permissions. 
+
+<details>
+  <summary><a href="https://github.com/cmrohityadav/blog">Blog Web App</a></summary>
+
+- Developed a React.js web app called BLOG, integrating Appwrite for user authentication and React-Redux Toolkit for state management.
+- Utilized React Hook Form, React Router, and TinyMCE for user-friendly data entry and navigation, enabling users to create, edit, and delete posts with personalized permissions.
 - Successfully deployed the application on Vercel for seamless access
+</details>
 
-### [Weather Website](https://github.com/cmrohityadav/JAVASCRIPT-lec/tree/master/Projects/14_Weather%20App)
-- Designed and developed a dynamic weather website using HTML, CSS, and JavaScript, powered by 
-the OpenWeatherMap API. The website provides real-time weather information for various locations, 
-displaying critical weather data such as temperature, humidity, wind speed, and more.
+<details>
+  <summary><a href="https://github.com/cmrohityadav/JAVASCRIPT-lec/tree/master/Projects/14_Weather%20App">Weather Website</a></summary>
 
+- Designed and developed a dynamic weather website using HTML, CSS, and JavaScript, powered by the OpenWeatherMap API.
+- The website provides real-time weather information for various locations, displaying critical weather data such as temperature, humidity, wind speed, and more.
+</details>
 
 ## 📫 Get in Touch
 
@@ -48,13 +57,17 @@ displaying critical weather data such as temperature, humidity, wind speed, and 
 - [Python](https://www.youtube.com/watch?v=Ca5DLSDfPec&list=PLu71SKxNbfoBsMugTFALhdLlZ5VOqCg2s)
 
 ## ⚡ Fun Fact
-- I like to explore the new places
-  
-# Open Source Contributions
-Here are some projects I've contributed to:
-## [UtsavSparsh](https://github.com/chinmaykeni9422/UtsavSparsh)
 
-Welcome to  UtsavSparsh! This is an open-source project aimed at create a comprehensive web application using React.js with the Vite bundler for frontend development. Tailwind CSS is utilized for styling purposes, while the backend is powered by Node.js and Express, with MongoDB as the database. The primary objective of the web app is to facilitate users in selecting and purchasing personalized event cards from various categories such as birthdays, weddings, and festivals.
+- I like to explore new places
+
+# Open Source Contributions
+
+Here are some projects I've contributed to:
+
+<details>
+  <summary><a href="https://github.com/chinmaykeni9422/UtsavSparsh">UtsavSparsh</a></summary>
+
+Welcome to UtsavSparsh! This is an open-source project aimed at creating a comprehensive web application using React.js with the Vite bundler for frontend development. Tailwind CSS is utilized for styling purposes, while the backend is powered by Node.js and Express, with MongoDB as the database. The primary objective of the web app is to facilitate users in selecting and purchasing personalized event cards from various categories such as birthdays, weddings, and festivals.
 
 ### Key features of the project include:
 
@@ -66,13 +79,14 @@ Welcome to  UtsavSparsh! This is an open-source project aimed at create a compre
   * PDF Purchase: Users have the option to purchase the customized card in PDF format for digital use.
   * Hard Copy Order: Users can place an order for a physical copy of the customized card, which will be delivered to their specified address.
 Overall, the project aims to offer a user-friendly platform for users to create, customize, and purchase event cards for various occasions, catering to both digital and physical delivery preferences.
-## My Contributions
+
+### My Contributions
 
 I've contributed to UtsavSparsh in the following ways:
 
-### Added Feature Login and Signup pages
+#### Added Feature: Login and Signup Pages
 
-- Developed a login and signup page using React Hook Form.
+- Developed login and signup pages using React Hook Form.
 - Both pages are fully responsive, ensuring optimal viewing on mobile and desktop devices.
 - The login page features fields for email and password, with a clear link to the signup page.
 - Input components have been designed for enhanced usability and aesthetic appeal.
@@ -80,14 +94,5 @@ I've contributed to UtsavSparsh in the following ways:
 - A prominent link is provided on the signup page for easy navigation back to the login page.
 - The user experience is seamless across different devices, prioritizing accessibility and user-friendliness.
 
-
-
-
-
 Feel free to explore these contributions and the rest of the project!
-
-
-<!---
-cmrohityadav/cmrohityadav is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+</details>
